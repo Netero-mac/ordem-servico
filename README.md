@@ -7,9 +7,7 @@
 
 Aplicação web para controlar o conserto de celulares e computadores do balcão até a entrega: abertura da OS, orçamento, aprovação pelo cliente, acompanhamento pelo WhatsApp, comprovantes em PDF e indicadores do mês.
 
-**🔗 Demonstração:** https://ordem-servico-wagd.onrender.com — entre com `admin@example.com` / `password` (administrador) ou `tecnico@example.com` / `password` (técnico).
-
-> A demonstração usa o plano gratuito da Render: o primeiro acesso pode levar até um minuto enquanto o servidor "acorda". Todos os dados são fictícios.
+> **Atenção:** o sistema não está mais hospedado online. Para usar, é preciso instalar e rodar na sua máquina, seguindo os passos de [Como rodar localmente](#como-rodar-localmente). Depois de carregar os dados fictícios, entre com `admin@example.com` / `password` (administrador) ou `tecnico@example.com` / `password` (técnico).
 
 ---
 
